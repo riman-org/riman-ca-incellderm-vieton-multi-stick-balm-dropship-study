@@ -858,5 +858,9 @@
       ],
       "conclusion": "Le Baume Vieton Multi Stick d'INCELLDERM démontre une forte adéquation produit-marché en matière d'utilisabilité physique et d'attributs sensoriels dans le climat canadien, comme en témoigne une note Top-2-Box de 90,5 % pour la précision d'application. Cependant, la viabilité commerciale du modèle d'expédition directe sans stock est actuellement compromise par des incertitudes logistiques et un manque de garantie réglementaire perçue, résultant en un NPS négatif de -48,0. Les interventions stratégiques doivent se concentrer sur l'amélioration de la transparence de la chaîne d'approvisionnement et le déploiement de contenu éducatif validant la conformité avec Santé Canada. En faisant passer le récit marketing d'histoires de brevets abstraites à des avantages concrets « INCI Propre » et en fournissant des outils de soutien numériques robustes aux planificateurs, RIMAN peut atténuer les barrières à l'adoption. La voie à suivre nécessite une approche collaborative entre les opérations de marque et les vendeurs indépendants pour stabiliser les marges et construire une rétention client à long terme dans un paysage concurrentiel dominé par des onguents établis comme Aquaphor."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
